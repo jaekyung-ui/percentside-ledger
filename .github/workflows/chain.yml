@@ -11,7 +11,7 @@ concurrency: { group: chain, cancel-in-progress: false }
 env:
   RPC: https://rpc.onyx.testnets.gno.land:443
   CHAIN: onyx-1
-  KEY: ledger
+  KEY: psbot
   GNO_HOME: /tmp/gnohome
 jobs:
   chain:

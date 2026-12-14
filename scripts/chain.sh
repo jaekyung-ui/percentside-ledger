@@ -4,7 +4,7 @@ set -euo pipefail
 export PATH="$HOME/bin:$PATH"
 KEY_PASS="$(head -c 24 /dev/urandom | base64 | tr -d '/+=')"; export KEY_PASS
 mkdir -p "$GNO_HOME"
-printf '%s\n%s\n%s\n' "$GNO_MNEMONIC" "$KEY_PASS" "$KEY_PASS" | gnokey add "$KEY" --recover --insecure-password-stdin --home "$GNO_HOME" >/dev/null
+printf '%s\n%s\n%s\n' "$GNO_MNEMONIC" "$KEY_PASS" "$KEY_PASS" | gnokey add --recover --insecure-password-stdin --home "$GNO_HOME" "$KEY" >/dev/null
 ADDR="$(gnokey list --home "$GNO_HOME" | grep -o 'g1[0-9a-z]\{38\}' | head -1)"
 PKG="gno.land/r/$ADDR/$(cat realm/PATHNAME)"; export PKG
 echo "address: $ADDR"
