@@ -1,16 +1,27 @@
-run: 49414661454 sha: eb10203be0607980a4206e7806eb0ad9a780719e at: 2026-12-14T23:01:00Z
+run: 49414926772 sha: 1ef4c86f132b55c4ce5c12a64cc56dc0822f5040 at: 2026-12-14T23:02:15Z
 
-ledger_test.gno:22:43: missing ',' in argument list (code=gnoParserError)
-ledger_test.gno:24:3: missing ',' in argument list (code=gnoParserError)
-ledger_test.gno:25:23: missing ',' in argument list (code=gnoParserError)
-ledger_test.gno:38:2: missing ',' in argument list (code=gnoParserError)
-ledger_test.gno:39:34: missing ',' before newline in argument list (code=gnoParserError)
-ledger_test.gno:40:2: expected operand, found '}' (code=gnoParserError)
-ledger_test.gno:42:2: missing ',' in argument list (code=gnoParserError)
-ledger_test.gno:43:22: missing ',' in argument list (code=gnoParserError)
-ledger_test.gno:45:2: missing ',' in argument list (code=gnoParserError)
-ledger_test.gno:46:42: missing ',' before newline in argument list (code=gnoParserError)
-ledger_test.gno:47:2: expected operand, found '}' (code=gnoParserError)
-FAIL    . 	0.00s
-FAIL
-FAIL: 0 build errors, 1 test errors
+=== RUN   TestCommitAndGet
+--- PASS: TestCommitAndGet (0.00s)
+--- GAS:  1591508
+=== RUN   TestOnlyPublisherWrites
+--- PASS: TestOnlyPublisherWrites (0.00s)
+--- GAS:  893874
+=== RUN   TestAppendOnly
+--- PASS: TestAppendOnly (0.00s)
+--- GAS:  1247053
+=== RUN   TestValidation
+--- PASS: TestValidation (0.00s)
+--- GAS:  2376212
+=== RUN   TestBeforeResultAndStats
+--- PASS: TestBeforeResultAndStats (0.00s)
+--- GAS:  1539763
+=== RUN   TestVoidExcludedFromScore
+--- PASS: TestVoidExcludedFromScore (0.00s)
+--- GAS:  755215
+=== RUN   TestPct
+--- PASS: TestPct (0.00s)
+--- GAS:  494307
+=== RUN   TestRender
+--- PASS: TestRender (0.01s)
+--- GAS:  17639830
+ok      . 	0.89s
