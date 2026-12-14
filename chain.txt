@@ -1,0 +1,22 @@
+run: 49424345052 sha: bda2b8315aa905115af33b222b9d7d18ca29377d at: 2026-12-14T23:56:57Z
+
+USAGE
+  add ledger [flags] <key-name>
+
+adds a Ledger key reference to the keybase.
+
+FLAGS
+  -account 0                      account number for HD derivation
+  -config ...                     config file (optional)
+  -derivation-path ...            derivation path for deriving the address
+  -entropy=false                  supply custom entropy for key generation instead of using computer's PRNG
+  -force=false                    override any existing key without interactive prompts
+  -home /tmp/gnohome              home directory
+  -index 0                        address index number for HD derivation
+  -insecure-password-stdin=false  WARNING! take password from stdin
+  -masked=false                   mask input characters (use with --entropy or --recover)
+  -nobackup=false                 don't print out seed phrase (if others are watching the terminal)
+  -quiet=false                    suppress output during execution
+  -recover=false                  provide seed phrase to recover existing key instead of creating
+  -remote 127.0.0.1:26657         remote node URL
+
