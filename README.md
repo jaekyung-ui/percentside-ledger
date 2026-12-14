@@ -16,7 +16,7 @@ Hackathon: [Gnome Tavern Hackathon](https://dorahacks.io/hackathon/gnome-tavern/
 
 ## Live
 
-- Realm (Onyx testnet): _added after deployment_
+- Realm (Onyx testnet): _deploying_
 - Source feed: https://percentside.com/api/ledger (read-only JSON, official picks since 2026-12-08)
 
 ## How it works
