@@ -19,10 +19,10 @@ func mustPanic(t *testing.T, want string, f func()) {
 	defer func() {
 		r := recover()
 		if r == nil {
-			t.Fatalf("expected panic containing "%s", got none", want)
+			t.Fatalf("expected panic containing [%s], got none", want)
 		}
 		if s, ok := r.(string); ok && !strings.Contains(s, want) {
-			t.Fatalf("panic "%s" does not contain "%s"", s, want)
+			t.Fatalf("panic [%s] does not contain [%s]", s, want)
 		}
 	}()
 	f()
@@ -40,13 +40,13 @@ func TestCommitAndGet(t *testing.T) {
 	}
 	g := Get(232)
 	if !strings.HasPrefix(g, "232|2025-12-08|KRW-BTC|long|3.00|2.00|42.80|24|") {
-		t.Fatalf("Get = "%s"", g)
+		t.Fatalf("Get = [%s]", g)
 	}
 	if Get(999) != "" {
 		t.Fatal("unknown id must return empty")
 	}
 	if State() != "232:o" {
-		t.Fatalf("State = "%s"", State())
+		t.Fatalf("State = [%s]", State())
 	}
 }
 
@@ -67,7 +67,7 @@ func TestAppendOnly(t *testing.T) {
 	mustPanic(t, "already settled", func() { settle(publisher, 7, "win", 300, t0+86400, t0+86600, 10) })
 	mustPanic(t, "unknown pick", func() { settle(publisher, 8, "win", 300, t0+86400, t0+86600, 10) })
 	if State() != "7:s" {
-		t.Fatalf("State = "%s"", State())
+		t.Fatalf("State = [%s]", State())
 	}
 }
 
@@ -123,7 +123,7 @@ func TestPct(t *testing.T) {
 	cases := map[int64]string{250: "2.50", 5: "0.05", -5: "-0.05", -210: "-2.10", 0: "0.00", 10000: "100.00"}
 	for in, want := range cases {
 		if got := pct(in); got != want {
-			t.Fatalf("pct(%d) = "%s", want "%s"", in, got, want)
+			t.Fatalf("pct(%d) = [%s], want [%s]", in, got, want)
 		}
 	}
 }
@@ -135,7 +135,7 @@ func TestRender(t *testing.T) {
 	home := Render("")
 	for _, want := range []string{"PercentSide Pick Ledger", "no edit and no delete", "| 1 | 0 | 1 | 1 | 0 | 0 | 100.00% | 3.00% |", "[232](:pick/232)", "before result"} {
 		if !strings.Contains(home, want) {
-			t.Fatalf("home render missing "%s":\n%s", want, home)
+			t.Fatalf("home render missing [%s]:\n%s", want, home)
 		}
 	}
 	one := Render("pick/232")
