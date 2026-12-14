@@ -1,0 +1,3 @@
+run: 49414424376 sha: b76d79ef9a28bacbad4637e32904017b1624ad3a at: 2026-12-14T22:59:32Z
+
+gnowork.toml file not found in current or any parent directory and gnomod.toml doesn't exists in current directory
