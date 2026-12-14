@@ -10,9 +10,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
-        with: { go-version: "1.25.x", cache: false }
+        with:
+          go-version: "1.25.x"
+          cache: false
       - uses: actions/cache@v4
-        with: { path: ~/bin, key: gno-v1.8.1-${{ runner.os }} }
+        with:
+          path: ~/bin
+          key: gno-v1.8.1-${{ runner.os }}
       - run: ./scripts/build-gno.sh
       - name: gno test
         run: |
@@ -23,5 +27,6 @@ jobs:
           gno test -v ./realm 2>&1 | tee /tmp/test.log
       - name: save log
         if: always()
-        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        env:
+          GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
         run: touch /tmp/test.log && ./scripts/push-status.sh test /tmp/test.log

@@ -20,14 +20,19 @@ jobs:
       - uses: actions/checkout@v4
       - name: need wallet secret
         id: have
-        env: { M: "${{ secrets.GNO_MNEMONIC }}" }
+        env:
+          M: "${{ secrets.GNO_MNEMONIC }}"
         run: if [ -n "$M" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "GNO_MNEMONIC not set yet — skipping"; fi
       - uses: actions/setup-go@v5
         if: steps.have.outputs.ok == '1'
-        with: { go-version: "1.25.x", cache: false }
+        with:
+          go-version: "1.25.x"
+          cache: false
       - uses: actions/cache@v4
         if: steps.have.outputs.ok == '1'
-        with: { path: ~/bin, key: gno-v1.8.1-${{ runner.os }} }
+        with:
+          path: ~/bin
+          key: gno-v1.8.1-${{ runner.os }}
       - name: run
         if: steps.have.outputs.ok == '1'
         env:
@@ -37,5 +42,6 @@ jobs:
           ( ./scripts/build-gno.sh && ./scripts/chain.sh ) 2>&1 | tee /tmp/chain.log
       - name: save log
         if: always() && steps.have.outputs.ok == '1'
-        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        env:
+          GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
         run: touch /tmp/chain.log && ./scripts/push-status.sh chain /tmp/chain.log
