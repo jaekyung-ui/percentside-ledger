@@ -312,7 +312,7 @@ func renderHome() string {
 	b.WriteString("## Latest picks\n\n")
 	b.WriteString("| # | Day | Coin | Side | Target / Stop | Result | On chain |\n|---|---|---|---|---|---|---|\n")
 	n := 0
-	for i := len(picks) - 1; i >= 0 && n < 60; i-- {
+	for i := len(picks) - 1; i >= 0 && n < 40; i-- {
 		p := picks[i]
 		res := outcomeLabel(p)
 		if p.Settled && p.Outcome != "void" {
