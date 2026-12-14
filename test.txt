@@ -1,3 +1,16 @@
-run: 49414424376 sha: b76d79ef9a28bacbad4637e32904017b1624ad3a at: 2026-12-14T22:59:32Z
+run: 49414661454 sha: eb10203be0607980a4206e7806eb0ad9a780719e at: 2026-12-14T23:01:00Z
 
-gnowork.toml file not found in current or any parent directory and gnomod.toml doesn't exists in current directory
+ledger_test.gno:22:43: missing ',' in argument list (code=gnoParserError)
+ledger_test.gno:24:3: missing ',' in argument list (code=gnoParserError)
+ledger_test.gno:25:23: missing ',' in argument list (code=gnoParserError)
+ledger_test.gno:38:2: missing ',' in argument list (code=gnoParserError)
+ledger_test.gno:39:34: missing ',' before newline in argument list (code=gnoParserError)
+ledger_test.gno:40:2: expected operand, found '}' (code=gnoParserError)
+ledger_test.gno:42:2: missing ',' in argument list (code=gnoParserError)
+ledger_test.gno:43:22: missing ',' in argument list (code=gnoParserError)
+ledger_test.gno:45:2: missing ',' in argument list (code=gnoParserError)
+ledger_test.gno:46:42: missing ',' before newline in argument list (code=gnoParserError)
+ledger_test.gno:47:2: expected operand, found '}' (code=gnoParserError)
+FAIL    . 	0.00s
+FAIL
+FAIL: 0 build errors, 1 test errors
