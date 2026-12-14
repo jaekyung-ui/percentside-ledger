@@ -24,7 +24,7 @@ jobs:
           # tests do not depend on the deploy address; use a placeholder path until it is set
           sed -i 's|REPLACE_ADDR|g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5|' realm/gnomod.toml
           set -o pipefail
-          gno test -v ./realm 2>&1 | tee /tmp/test.log
+          (cd realm && gno test -v .) 2>&1 | tee /tmp/test.log
       - name: save log
         if: always()
         env:
