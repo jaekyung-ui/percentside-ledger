@@ -28,7 +28,13 @@ function call(func, args) {
   return h ? h[1] : "?";
 }
 
-const feed = await (await fetch(FEED, { headers: { "user-agent": "percentside-ledger-sync" } })).json();
+async function getFeed() { // runner DNS sometimes fails once (EAI_AGAIN) — retry a few times
+  for (let i = 1; ; i++) {
+    try { const r = await fetch(FEED, { headers: { "user-agent": "percentside-ledger-sync" } }); if (r.ok) return await r.json(); throw new Error("HTTP " + r.status); }
+    catch (e) { if (i >= 4) throw e; console.log(`feed: ${e.message || e} — retry ${i}`); await new Promise((r) => setTimeout(r, 5000 * i)); }
+  }
+}
+const feed = await getFeed();
 if (!Array.isArray(feed.picks)) throw new Error("feed has no picks");
 const state = readState();
 console.log(`feed ${feed.picks.length} picks, chain ${state.size} picks`);
