@@ -2,7 +2,8 @@ name: chain
 # Deploys the realm once (if it is not on chain yet) and then copies new picks/results every 10 minutes.
 on:
   push:
-    branches: [main]
+    # "tick": empty commits from a scheduled task, because GitHub's own schedule never fired for this repo (2026-12-15)
+    branches: [main, tick]
   schedule:
     - cron: "*/10 * * * *"
 permissions:
@@ -18,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: need wallet secret
         id: have
         env:
