@@ -1,2 +1,2 @@
-module = "gno.land/r/REPLACE_ADDR/ledger"
+module = "gno.land/r/REPLACE_ADDR/pickledger"
 gno = "0.9"

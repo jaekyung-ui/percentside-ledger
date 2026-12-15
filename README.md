@@ -54,8 +54,8 @@ cd realm && gno test -v .
 ## Layout
 
 ```
-realm/ledger.gno        the realm
-realm/ledger_test.gno   unit tests
+realm/pickledger.gno    the realm
+realm/pickledger_test.gno  unit tests
 realm/gnomod.toml       module path (address filled in at deploy time)
 scripts/chain.sh        import key from a secret, deploy once, then sync
 scripts/sync.mjs        feed → Commit/Settle, append-only

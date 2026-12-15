@@ -1,4 +1,4 @@
-// Package ledger is PercentSide's public pick ledger on Gno.land.
+// Package pickledger is PercentSide's public pick ledger on Gno.land.
 //
 // PercentSide (percentside.com) publishes daily short-term crypto picks
 // (virtual, not orders) and scores each one 24 hours later. Its rule has
@@ -15,7 +15,7 @@
 //     could not have been chosen with hindsight of its result.
 //
 // Guards panic: returning an error does not revert state in Gno.
-package ledger
+package pickledger
 
 import (
 	"chain/runtime"
