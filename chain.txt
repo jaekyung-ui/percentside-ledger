@@ -1,4 +1,4 @@
-run: 49433405483 sha: df153e04e300782e73f8a1c1dbfbcf8308be8933 at: 2026-12-15T00:57:26Z
+run: 49433927558 sha: 7d948aad03b8b16a0f64a7c23ee02ada84b5effe at: 2026-12-15T00:59:05Z
 
 warning: refs/tags/v1.8.1 8107b128e678ad794b426876850fe29e7e86b644 is not a commit!
 Note: switching to '296f29ac3a70e2110bdc84c0975aa43625b31132'.
@@ -23,9 +23,9 @@ Enter a passphrase to encrypt your private key on disk:
 Repeat the passphrase: 
 address: g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5
 package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-balance: data: "281208700ugnot"
+balance: data: "273654500ugnot"
 realm is live: https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-feed 33 picks, chain 0 picks
+feed 33 picks, chain 20 picks
 Enter password.
 Enter password.
 Enter password.
@@ -41,69 +41,19 @@ Enter password.
 Enter password.
 Enter password.
 Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-commit 232 @1866483
-settle 232 loss @1866484
-commit 233 @1866485
-settle 233 loss @1866486
-commit 234 @1866487
-settle 234 win @1866488
-commit 235 @1866489
-settle 235 loss @1866490
-commit 236 @1866491
-settle 236 loss @1866492
-commit 237 @1866493
-settle 237 win @1866494
-commit 238 @1866495
-settle 238 timeout @1866496
-commit 239 @1866497
-settle 239 win @1866498
-commit 240 @1866499
-settle 240 loss @1866500
-commit 241 @1866501
-settle 241 win @1866502
-commit 242 @1866503
-settle 242 win @1866504
-commit 243 @1866505
-settle 243 timeout @1866506
-commit 244 @1866507
-settle 244 timeout @1866508
-commit 245 @1866509
-settle 245 loss @1866510
-commit 246 @1866511
-settle 246 timeout @1866512
-commit 247 @1866513
-settle 247 win @1866514
-commit 248 @1866515
-settle 248 timeout @1866516
-commit 249 @1866517
-settle 249 loss @1866518
-commit 250 @1866519
-settle 250 loss @1866520
-commit 251 @1866521
-settle 251 timeout @1866522
-chain now: 20 picks
+commit 252 @1866534
+settle 252 timeout @1866535
+commit 253 @1866536
+settle 253 win @1866537
+commit 254 @1866538
+commit 255 @1866539
+commit 256 @1866540
+commit 257 @1866541
+commit 258 @1866542
+commit 259 @1866543
+commit 260 @1866544
+commit 261 @1866545
+commit 262 @1866546
+commit 263 @1866547
+commit 264 @1866548
+chain now: 33 picks
