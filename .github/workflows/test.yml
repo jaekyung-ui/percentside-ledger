@@ -20,7 +20,7 @@ jobs:
       - run: ./scripts/build-gno.sh
       - name: gno test
         run: |
-          export PATH="$HOME/bin:$PATH"
+          export PATH="$HOME/bin:$PATH" GNOROOT=/tmp/gno
           # tests do not depend on the deploy address; use a placeholder path until it is set
           sed -i 's|REPLACE_ADDR|g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5|' realm/gnomod.toml
           set -o pipefail
