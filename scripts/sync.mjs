@@ -5,7 +5,7 @@ import { execFileSync } from "node:child_process";
 
 const { PKG, RPC, CHAIN, KEY, GNO_HOME, KEY_PASS } = process.env;
 const FEED = process.env.FEED || "https://percentside.com/api/ledger";
-const MAX_TX = Number(process.env.MAX_TX || 40);
+const MAX_TX = Number(process.env.MAX_TX || 80);
 for (const [k, v] of Object.entries({ PKG, RPC, CHAIN, KEY, GNO_HOME, KEY_PASS })) if (!v) { console.error(`missing env ${k}`); process.exit(2); }
 
 const x100 = (v) => Math.round(Number(v) * 100);
