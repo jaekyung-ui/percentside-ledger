@@ -1,11 +1,11 @@
-run: 49427324383 sha: 4ae9148359db382b48fcdf7459137c47dde8dbec at: 2026-12-15T00:15:28Z
+run: 49427606236 sha: 9b46baeaa734fd0813634d16aedc1a2d82df60ae at: 2026-12-15T00:17:12Z
 
-/tmp/gno/gnovm/stdlibs/strings: open /tmp/gno/gnovm/stdlibs/strings: no such file or directory (type: *fs.PathError)
-FAIL    ./../../../../../../tmp/gno/gnovm/stdlibs/strings 	[setup failed]
 /home/runner/work/percentside-ledger/percentside-ledger/realm/ledger.gno:23:2: package strconv is not in std (/tmp/gno/gnovm/stdlibs/strconv)
 /home/runner/work/percentside-ledger/percentside-ledger/realm/ledger.gno:24:2: package strings is not in std (/tmp/gno/gnovm/stdlibs/strings)
 FAIL    . 	[setup failed]
 /tmp/gno/gnovm/stdlibs/strconv: open /tmp/gno/gnovm/stdlibs/strconv: no such file or directory (type: *fs.PathError)
 FAIL    ./../../../../../../tmp/gno/gnovm/stdlibs/strconv 	[setup failed]
+/tmp/gno/gnovm/stdlibs/strings: open /tmp/gno/gnovm/stdlibs/strings: no such file or directory (type: *fs.PathError)
+FAIL    ./../../../../../../tmp/gno/gnovm/stdlibs/strings 	[setup failed]
 FAIL
 FAIL: 4 build errors, 0 test errors
