@@ -1,23 +1,59 @@
-run: 49427606269 sha: 9b46baeaa734fd0813634d16aedc1a2d82df60ae at: 2026-12-15T00:17:41Z
+run: 49432939471 sha: 1bb25badd333d9986ad96b42164935b4d73abe1f at: 2026-12-15T00:51:42Z
+
+warning: refs/tags/v1.8.1 8107b128e678ad794b426876850fe29e7e86b644 is not a commit!
+Note: switching to '296f29ac3a70e2110bdc84c0975aa43625b31132'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
 
 Enter your bip39 mnemonic
 Enter a passphrase to encrypt your private key on disk: 
 Repeat the passphrase: 
 address: g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5
-package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger
-balance: data: "287192300ugnot"
-realm is live: https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger
-feed 33 picks, chain 27 picks
+package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
+balance: data: "285555400ugnot"
+deploying gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger ...
+module = "gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger"
+gno = "0.9"
 Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-commit 259 @1865923
-commit 260 @1865924
-commit 261 @1865925
-commit 262 @1865926
-commit 263 @1865927
-commit 264 @1865928
-chain now: 33 picks
+GAS WANTED: 50000000
+GAS USED:   754111
+HEIGHT:     1866434
+EVENTS:     []
+INFO:       vm.version=v1.9.0-rc.2
+TX HASH:    EiICAVPFDfGef43S+RF7SjMfG8ecFpgqVilteZ6gSNc=
+PKGPATH:    gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
+--= Error =--
+Data: invalid package path
+Msg Traces:
+    0  gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: vm.InvalidPkgPathError{abciError:vm.abciError{}}
+Msg Traces:
+    0  github.com/gnolang/gno/gno.land/pkg/sdk/vm/errors.go:89 - package name "ledger" does not match path element "pickledger"
+Stack Trace:
+    0  github.com/gnolang/gno/tm2/pkg/errors/errors.go:93
+    1  github.com/gnolang/gno/gno.land/pkg/sdk/vm/errors.go:89
+    2  github.com/gnolang/gno/gno.land/pkg/sdk/vm/keeper.go:737
+    3  github.com/gnolang/gno/gno.land/pkg/sdk/vm/keeper.go:915
+    4  github.com/gnolang/gno/gno.land/pkg/sdk/vm/handler.go:47
+    5  github.com/gnolang/gno/gno.land/pkg/sdk/vm/handler.go:30
+    6  github.com/gnolang/gno/tm2/pkg/sdk/baseapp.go:833
+    7  github.com/gnolang/gno/tm2/pkg/sdk/baseapp.go:1104
+    8  github.com/gnolang/gno/tm2/pkg/sdk/baseapp.go:720
+    9  github.com/gnolang/gno/tm2/pkg/bft/abci/client/local_client.go:95
+   10  github.com/gnolang/gno/tm2/pkg/bft/appconn/app_conn.go:74
+... 13 more lines elided,events:[]
+--= /Error =--
+
