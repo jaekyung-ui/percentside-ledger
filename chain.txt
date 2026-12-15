@@ -1,4 +1,4 @@
-run: 49433095829 sha: 577df2613acb6045b07284a08de01172534a0347 at: 2026-12-15T00:53:39Z
+run: 49433405483 sha: df153e04e300782e73f8a1c1dbfbcf8308be8933 at: 2026-12-15T00:57:26Z
 
 warning: refs/tags/v1.8.1 8107b128e678ad794b426876850fe29e7e86b644 is not a commit!
 Note: switching to '296f29ac3a70e2110bdc84c0975aa43625b31132'.
@@ -23,33 +23,87 @@ Enter a passphrase to encrypt your private key on disk:
 Repeat the passphrase: 
 address: g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5
 package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-balance: data: "284555400ugnot"
-deploying gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger ...
-module = "gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger"
-gno = "0.9"
+balance: data: "281208700ugnot"
+realm is live: https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
+feed 33 picks, chain 0 picks
 Enter password.
-
-OK!
-GAS WANTED: 50000000
-GAS USED:   18955957
-HEIGHT:     1866452
-EVENTS:     []
-INFO:       
-TX HASH:    LqoCvI3ezIseEfXyddyRLRJOtpoC9+pM3nR6p5UzzdI=
-PKGPATH:    gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-enabled after ~40s
-node:internal/modules/run_main:107
-    triggerUncaughtException(
-    ^
-
-[TypeError: fetch failed] {
-  [cause]: Error: getaddrinfo EAI_AGAIN percentside.com
-      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:123:26) {
-    errno: -3001,
-    code: 'EAI_AGAIN',
-    syscall: 'getaddrinfo',
-    hostname: 'percentside.com'
-  }
-}
-
-Node.js v24.22.3
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+commit 232 @1866483
+settle 232 loss @1866484
+commit 233 @1866485
+settle 233 loss @1866486
+commit 234 @1866487
+settle 234 win @1866488
+commit 235 @1866489
+settle 235 loss @1866490
+commit 236 @1866491
+settle 236 loss @1866492
+commit 237 @1866493
+settle 237 win @1866494
+commit 238 @1866495
+settle 238 timeout @1866496
+commit 239 @1866497
+settle 239 win @1866498
+commit 240 @1866499
+settle 240 loss @1866500
+commit 241 @1866501
+settle 241 win @1866502
+commit 242 @1866503
+settle 242 win @1866504
+commit 243 @1866505
+settle 243 timeout @1866506
+commit 244 @1866507
+settle 244 timeout @1866508
+commit 245 @1866509
+settle 245 loss @1866510
+commit 246 @1866511
+settle 246 timeout @1866512
+commit 247 @1866513
+settle 247 win @1866514
+commit 248 @1866515
+settle 248 timeout @1866516
+commit 249 @1866517
+settle 249 loss @1866518
+commit 250 @1866519
+settle 250 loss @1866520
+commit 251 @1866521
+settle 251 timeout @1866522
+chain now: 20 picks
