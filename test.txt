@@ -1,11 +1,27 @@
-run: 49432640118 sha: 9bb90d3c4d964f53eb73e756ec6c76aa9ed8552f at: 2026-12-15T00:49:42Z
+run: 49432794721 sha: c421ddbdbf6333d088e48d2fbb9d7fe2995537e5 at: 2026-12-15T00:50:40Z
 
-/home/runner/work/percentside-ledger/percentside-ledger/realm/ledger.gno:23:2: package strconv is not in std (/tmp/gno/gnovm/stdlibs/strconv)
-/home/runner/work/percentside-ledger/percentside-ledger/realm/ledger.gno:24:2: package strings is not in std (/tmp/gno/gnovm/stdlibs/strings)
-FAIL    . 	[setup failed]
-/tmp/gno/gnovm/stdlibs/strconv: open /tmp/gno/gnovm/stdlibs/strconv: no such file or directory (type: *fs.PathError)
-FAIL    ./../../../../../../tmp/gno/gnovm/stdlibs/strconv 	[setup failed]
-/tmp/gno/gnovm/stdlibs/strings: open /tmp/gno/gnovm/stdlibs/strings: no such file or directory (type: *fs.PathError)
-FAIL    ./../../../../../../tmp/gno/gnovm/stdlibs/strings 	[setup failed]
-FAIL
-FAIL: 4 build errors, 0 test errors
+=== RUN   TestCommitAndGet
+--- PASS: TestCommitAndGet (0.00s)
+--- GAS:  1591508
+=== RUN   TestOnlyPublisherWrites
+--- PASS: TestOnlyPublisherWrites (0.00s)
+--- GAS:  893874
+=== RUN   TestAppendOnly
+--- PASS: TestAppendOnly (0.00s)
+--- GAS:  1247053
+=== RUN   TestValidation
+--- PASS: TestValidation (0.00s)
+--- GAS:  2376212
+=== RUN   TestBeforeResultAndStats
+--- PASS: TestBeforeResultAndStats (0.00s)
+--- GAS:  1539763
+=== RUN   TestVoidExcludedFromScore
+--- PASS: TestVoidExcludedFromScore (0.00s)
+--- GAS:  755215
+=== RUN   TestPct
+--- PASS: TestPct (0.00s)
+--- GAS:  494307
+=== RUN   TestRender
+--- PASS: TestRender (0.00s)
+--- GAS:  26242824
+ok      . 	0.94s
