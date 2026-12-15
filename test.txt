@@ -1,4 +1,4 @@
-run: 49427606236 sha: 9b46baeaa734fd0813634d16aedc1a2d82df60ae at: 2026-12-15T00:17:12Z
+run: 49432640118 sha: 9bb90d3c4d964f53eb73e756ec6c76aa9ed8552f at: 2026-12-15T00:49:42Z
 
 /home/runner/work/percentside-ledger/percentside-ledger/realm/ledger.gno:23:2: package strconv is not in std (/tmp/gno/gnovm/stdlibs/strconv)
 /home/runner/work/percentside-ledger/percentside-ledger/realm/ledger.gno:24:2: package strings is not in std (/tmp/gno/gnovm/stdlibs/strings)
