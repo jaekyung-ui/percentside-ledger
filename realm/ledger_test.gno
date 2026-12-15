@@ -133,13 +133,16 @@ func TestRender(t *testing.T) {
 	add(232, t0, t0+30)
 	settle(publisher, 232, "win", 300, t0+86400, t0+86500, 7)
 	home := Render("")
-	for _, want := range []string{"PercentSide Pick Ledger", "no edit and no delete", "| 1 | 0 | 1 | 1 | 0 | 0 | 100.00% | 3.00% |", "[232](:pick/232)", "before result"} {
+	if strings.Contains(home, "](:") {
+		t.Fatalf("bare colon links are rejected by gnoweb:\n%s", home)
+	}
+	for _, want := range []string{"PercentSide Pick Ledger", "no edit and no delete", "| 1 | 0 | 1 | 1 | 0 | 0 | 100.00% | 3.00% |", ":pick/232)", "before result"} {
 		if !strings.Contains(home, want) {
 			t.Fatalf("home render missing [%s]:\n%s", want, home)
 		}
 	}
 	one := Render("pick/232")
-	if !strings.Contains(one, "committed **before** the result was known") || !strings.Contains(one, "win 3.00%") {
+	if !strings.Contains(one, "committed **before** the result was known") || !strings.Contains(one, "win 3.00%") || !strings.Contains(one, "[Back to the ledger](/r/") {
 		t.Fatalf("pick render:\n%s", one)
 	}
 	if !strings.Contains(Render("pick/1"), "Not found") || !strings.Contains(Render("pick/x"), "Not found") {

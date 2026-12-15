@@ -322,7 +322,7 @@ func renderHome() string {
 		if p.BeforeResult() {
 			when = "before result"
 		}
-		b.WriteString("| [" + strconv.FormatInt(p.ID, 10) + "](:pick/" + strconv.FormatInt(p.ID, 10) + ") | " + p.PickDate + " | " + p.Name + " (" + p.Market + ") | " + p.Direction +
+		b.WriteString("| " + pickLink(p.ID) + " | " + p.PickDate + " | " + p.Name + " (" + p.Market + ") | " + p.Direction +
 			" | +" + pct(p.TargetX100) + "% / -" + pct(p.StopX100) + "% | " + res + " | " + when + " |\n")
 		n++
 	}
@@ -361,8 +361,19 @@ func renderPick(p *Pick) string {
 	} else {
 		b.WriteString("| Result | open |\n")
 	}
-	b.WriteString("\n[Back to the ledger](:)\n")
+	b.WriteString("\n[Back to the ledger](" + self() + ")\n")
 	return b.String()
 }
 
 func itoa(n int) string { return strconv.Itoa(n) }
+
+// self returns this realm's gnoweb path, e.g. /r/g1.../pickledger.
+// gnoweb rejects bare ":pick/1" links, so links are written as full paths.
+func self() string {
+	return strings.TrimPrefix(unsafe.CurrentRealm().PkgPath(), "gno.land")
+}
+
+func pickLink(id int64) string {
+	s := strconv.FormatInt(id, 10)
+	return "[" + s + "](" + self() + ":pick/" + s + ")"
+}
