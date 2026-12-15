@@ -1,104 +1,74 @@
-run: 49424529779 sha: 58339b3ef97e379d8af7b4a379c695d319ee3656 at: 2026-12-15T00:01:34Z
+run: 49427324256 sha: 4ae9148359db382b48fcdf7459137c47dde8dbec at: 2026-12-15T00:16:11Z
 
 Enter your bip39 mnemonic
 Enter a passphrase to encrypt your private key on disk: 
 Repeat the passphrase: 
 address: g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5
 package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger
-balance: data: "300000000ugnot"
-deploying gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger ...
-module = "gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger"
-gno = "0.9"
+balance: data: "289303100ugnot"
+realm is live: https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger
+feed 33 picks, chain 20 picks
 Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+--= Error =--
+Data: RPC error -32603 - Internal error: request timeout
+Msg Traces:
+    0  /tmp/gno/tm2/pkg/crypto/keys/client/broadcast.go:174 - broadcasting bytes
+    1  /tmp/gno/tm2/pkg/crypto/keys/client/maketx.go:362 - broadcast tx
+--= /Error =--
 
-OK!
-GAS WANTED: 50000000
-GAS USED:   18535723
-HEIGHT:     1865639
-EVENTS:     []
-INFO:       
-TX HASH:    /fNth9p+BNUx9AjCROP+LWxpXnM1phbAqFVMPaZtHjY=
-PKGPATH:    gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger
-enabled after ~40s
-feed 28 picks, chain 0 picks
+node:internal/errors:986
+  const err = new Error(message);
+              ^
+
+Error: Command failed: gnokey maketx call -pkgpath gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger -func Commit -args 258 -args 2026-12-14 -args KRW-ETC -args 이더리움클래식 -args short -args 300 -args 500 -args 3950 -args 24 -args 1797206406 -gas-fee 100000ugnot -gas-wanted 10000000 -max-deposit 2000000ugnot -broadcast -chainid onyx-1 -remote https://rpc.onyx.testnets.gno.land:443 -home /tmp/gnohome -insecure-password-stdin psbot
 Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-commit 232 @1865652
-settle 232 loss @1865653
-commit 233 @1865654
-settle 233 loss @1865655
-commit 234 @1865656
-settle 234 win @1865657
-commit 235 @1865658
-settle 235 loss @1865659
-commit 236 @1865660
-settle 236 loss @1865661
-commit 237 @1865662
-settle 237 win @1865663
-commit 238 @1865664
-settle 238 timeout @1865665
-commit 239 @1865666
-settle 239 win @1865667
-commit 240 @1865668
-settle 240 loss @1865669
-commit 241 @1865670
-settle 241 win @1865671
-commit 242 @1865672
-settle 242 win @1865673
-commit 243 @1865674
-settle 243 timeout @1865675
-commit 244 @1865676
-settle 244 timeout @1865677
-commit 245 @1865678
-settle 245 loss @1865679
-commit 246 @1865680
-settle 246 timeout @1865681
-commit 247 @1865682
-settle 247 win @1865683
-commit 248 @1865684
-settle 248 timeout @1865685
-commit 249 @1865686
-settle 249 loss @1865687
-commit 250 @1865688
-settle 250 loss @1865689
-commit 251 @1865690
-settle 251 timeout @1865691
-chain now: 20 picks
+--= Error =--
+Data: RPC error -32603 - Internal error: request timeout
+Msg Traces:
+    0  /tmp/gno/tm2/pkg/crypto/keys/client/broadcast.go:174 - broadcasting bytes
+    1  /tmp/gno/tm2/pkg/crypto/keys/client/maketx.go:362 - broadcast tx
+--= /Error =--
+
+
+    at genericNodeError (node:internal/errors:986:15)
+    at wrappedFn (node:internal/errors:540:14)
+    at checkExecSyncError (node:child_process:943:11)
+    at execFileSync (node:child_process:979:15)
+    at call (file:///home/runner/work/percentside-ledger/percentside-ledger/scripts/sync.mjs:26:15)
+    at file:///home/runner/work/percentside-ledger/percentside-ledger/scripts/sync.mjs:42:15
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  status: 1,
+  signal: null,
+  output: [
+    null,
+    '',
+    'Enter password.\n' +
+      '--= Error =--\n' +
+      'Data: RPC error -32603 - Internal error: request timeout\n' +
+      'Msg Traces:\n' +
+      '    0  /tmp/gno/tm2/pkg/crypto/keys/client/broadcast.go:174 - broadcasting bytes\n' +
+      '    1  /tmp/gno/tm2/pkg/crypto/keys/client/maketx.go:362 - broadcast tx\n' +
+      '--= /Error =--\n' +
+      '\n'
+  ],
+  pid: 2698,
+  stdout: '',
+  stderr: 'Enter password.\n' +
+    '--= Error =--\n' +
+    'Data: RPC error -32603 - Internal error: request timeout\n' +
+    'Msg Traces:\n' +
+    '    0  /tmp/gno/tm2/pkg/crypto/keys/client/broadcast.go:174 - broadcasting bytes\n' +
+    '    1  /tmp/gno/tm2/pkg/crypto/keys/client/maketx.go:362 - broadcast tx\n' +
+    '--= /Error =--\n' +
+    '\n'
+}
+
+Node.js v24.22.3
