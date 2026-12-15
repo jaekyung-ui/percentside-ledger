@@ -16,9 +16,9 @@ Hackathon: [Gnome Tavern Hackathon](https://dorahacks.io/hackathon/gnome-tavern/
 
 ## Live
 
-- Realm (Onyx testnet): https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger
+- Realm (Onyx testnet): https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
 - Publisher address: `g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5`
-- Deploy tx: `/fNth9p+BNUx9AjCROP+LWxpXnM1phbAqFVMPaZtHjY=` (block 1865639, 2026-12-15)
+- First deployment (`/ledger`, 2026-12-15) is superseded: its pick links used a form gnoweb rejects, and realms cannot be edited, so the fixed version was deployed to `/pickledger`. The old realm stays on chain as it is.
 - Source feed: https://percentside.com/api/ledger (read-only JSON, official picks since 2026-12-08)
 
 ## How it works
