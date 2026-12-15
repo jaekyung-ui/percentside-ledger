@@ -30,23 +30,50 @@ function call(func, args) {
 
 const feed = await (await fetch(FEED, { headers: { "user-agent": "percentside-ledger-sync" } })).json();
 if (!Array.isArray(feed.picks)) throw new Error("feed has no picks");
-const state = new Map();
-for (const s of String(qeval("State()")).split(",").filter(Boolean)) { const [id, st] = s.split(":"); state.set(Number(id), st); }
+const state = readState();
 console.log(`feed ${feed.picks.length} picks, chain ${state.size} picks`);
+
+function readState() {
+  const m = new Map();
+  for (const s of String(qeval("State()")).split(",").filter(Boolean)) { const [id, st] = s.split(":"); m.set(Number(id), st); }
+  return m;
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// The public RPC sometimes answers "request timeout" although the tx still lands.
+// After any error, re-read the chain: if the write is there, go on; if not, try once more; then stop
+// (the next run in 10 minutes continues from the chain state, and the realm rejects duplicates anyway).
+async function write(func, args, id, want) {
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try { return call(func, args); } catch (e) {
+      const msg = String(e.stderr || e.message || e).split("\n").find((l) => /Data:|panic|error/i.test(l)) || "error";
+      console.log(`${func} ${id}: ${msg.trim()} — checking chain`);
+      for (let k = 0; k < 4; k++) {
+        await sleep(8000);
+        if (readState().get(id) === want || (want === "o" && readState().get(id) === "s")) return "confirmed";
+      }
+    }
+  }
+  return null;
+}
 
 let n = 0;
 const done = [];
+let stopped = "";
 for (const p of [...feed.picks].sort((a, b) => a.id - b.id)) {
-  if (n >= MAX_TX) break;
+  if (n >= MAX_TX || stopped) break;
   if (!state.has(p.id)) {
-    const h = call("Commit", [p.id, p.pickDate, p.market, p.name, p.direction, x100(p.targetPct), x100(p.stopPct), x100(p.probWin), p.holdHours, sec(p.createdAt)]);
+    const h = await write("Commit", [p.id, p.pickDate, p.market, p.name, p.direction, x100(p.targetPct), x100(p.stopPct), x100(p.probWin), p.holdHours, sec(p.createdAt)], p.id, "o");
+    if (!h) { stopped = `commit ${p.id} not confirmed`; break; }
     state.set(p.id, "o"); n++; done.push(`commit ${p.id} @${h}`);
   }
   if (n >= MAX_TX) break;
   if (p.result && state.get(p.id) === "o") {
-    const h = call("Settle", [p.id, p.result.outcome, x100(p.result.returnPct), sec(p.result.scoredAt)]);
+    const h = await write("Settle", [p.id, p.result.outcome, x100(p.result.returnPct), sec(p.result.scoredAt)], p.id, "s");
+    if (!h) { stopped = `settle ${p.id} not confirmed`; break; }
     state.set(p.id, "s"); n++; done.push(`settle ${p.id} ${p.result.outcome} @${h}`);
   }
 }
 console.log(done.length ? done.join("\n") : "nothing new");
+if (stopped) console.log(`stopped early: ${stopped} (RPC trouble; next run continues)`);
 console.log(`chain now: ${qeval("Count()")} picks`);
