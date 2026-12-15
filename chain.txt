@@ -1,22 +1,104 @@
-run: 49424345052 sha: bda2b8315aa905115af33b222b9d7d18ca29377d at: 2026-12-14T23:56:57Z
+run: 49424529779 sha: 58339b3ef97e379d8af7b4a379c695d319ee3656 at: 2026-12-15T00:01:34Z
 
-USAGE
-  add ledger [flags] <key-name>
+Enter your bip39 mnemonic
+Enter a passphrase to encrypt your private key on disk: 
+Repeat the passphrase: 
+address: g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5
+package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger
+balance: data: "300000000ugnot"
+deploying gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger ...
+module = "gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger"
+gno = "0.9"
+Enter password.
 
-adds a Ledger key reference to the keybase.
-
-FLAGS
-  -account 0                      account number for HD derivation
-  -config ...                     config file (optional)
-  -derivation-path ...            derivation path for deriving the address
-  -entropy=false                  supply custom entropy for key generation instead of using computer's PRNG
-  -force=false                    override any existing key without interactive prompts
-  -home /tmp/gnohome              home directory
-  -index 0                        address index number for HD derivation
-  -insecure-password-stdin=false  WARNING! take password from stdin
-  -masked=false                   mask input characters (use with --entropy or --recover)
-  -nobackup=false                 don't print out seed phrase (if others are watching the terminal)
-  -quiet=false                    suppress output during execution
-  -recover=false                  provide seed phrase to recover existing key instead of creating
-  -remote 127.0.0.1:26657         remote node URL
-
+OK!
+GAS WANTED: 50000000
+GAS USED:   18535723
+HEIGHT:     1865639
+EVENTS:     []
+INFO:       
+TX HASH:    /fNth9p+BNUx9AjCROP+LWxpXnM1phbAqFVMPaZtHjY=
+PKGPATH:    gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger
+enabled after ~40s
+feed 28 picks, chain 0 picks
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+commit 232 @1865652
+settle 232 loss @1865653
+commit 233 @1865654
+settle 233 loss @1865655
+commit 234 @1865656
+settle 234 win @1865657
+commit 235 @1865658
+settle 235 loss @1865659
+commit 236 @1865660
+settle 236 loss @1865661
+commit 237 @1865662
+settle 237 win @1865663
+commit 238 @1865664
+settle 238 timeout @1865665
+commit 239 @1865666
+settle 239 win @1865667
+commit 240 @1865668
+settle 240 loss @1865669
+commit 241 @1865670
+settle 241 win @1865671
+commit 242 @1865672
+settle 242 win @1865673
+commit 243 @1865674
+settle 243 timeout @1865675
+commit 244 @1865676
+settle 244 timeout @1865677
+commit 245 @1865678
+settle 245 loss @1865679
+commit 246 @1865680
+settle 246 timeout @1865681
+commit 247 @1865682
+settle 247 win @1865683
+commit 248 @1865684
+settle 248 timeout @1865685
+commit 249 @1865686
+settle 249 loss @1865687
+commit 250 @1865688
+settle 250 loss @1865689
+commit 251 @1865690
+settle 251 timeout @1865691
+chain now: 20 picks
