@@ -16,7 +16,9 @@ Hackathon: [Gnome Tavern Hackathon](https://dorahacks.io/hackathon/gnome-tavern/
 
 ## Live
 
-- Realm (Onyx testnet): _deploying_
+- Realm (Onyx testnet): https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/ledger
+- Publisher address: `g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5`
+- Deploy tx: `/fNth9p+BNUx9AjCROP+LWxpXnM1phbAqFVMPaZtHjY=` (block 1865639, 2026-12-15)
 - Source feed: https://percentside.com/api/ledger (read-only JSON, official picks since 2026-12-08)
 
 ## How it works
