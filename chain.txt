@@ -1,4 +1,4 @@
-run: 49682541651 sha: e3fbbde74d6e5f4efb7f9fa8bf560b8ea1d75684 at: 2026-12-16T00:22:00Z
+run: 49709246476 sha: a075aa86ffd5c87395eec9b4e80226e16160cf53 at: 2026-12-16T03:21:29Z
 
 warning: refs/tags/v1.8.1 8107b128e678ad794b426876850fe29e7e86b644 is not a commit!
 Note: switching to '296f29ac3a70e2110bdc84c0975aa43625b31132'.
@@ -23,23 +23,11 @@ Enter a passphrase to encrypt your private key on disk:
 Repeat the passphrase: 
 address: g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5
 package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-balance: data: "269378500ugnot"
+balance: data: "267695100ugnot"
 realm is live: https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-feed 38 picks, chain 33 picks
+feed 38 picks, chain 38 picks
 Enter password.
 Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-settle 260 win @1889127
-settle 261 timeout @1889128
-settle 262 loss @1889129
-commit 265 @1889130
-commit 266 @1889131
-commit 267 @1889132
-commit 268 @1889133
-commit 269 @1889134
+settle 263 win @1892060
+settle 264 timeout @1892061
 chain now: 38 picks
