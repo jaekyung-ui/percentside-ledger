@@ -1,4 +1,4 @@
-run: 49871403681 sha: 31749d0184f87b5fe563de9b20d919d6077d54fd at: 2026-12-16T18:24:50Z
+run: 49940558064 sha: bb88b15e3e7fdee9275b97964940e8a8f22a7eb0 at: 2026-12-17T00:23:26Z
 
 warning: refs/tags/v1.8.1 8107b128e678ad794b426876850fe29e7e86b644 is not a commit!
 Note: switching to '296f29ac3a70e2110bdc84c0975aa43625b31132'.
@@ -25,6 +25,36 @@ address: g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5
 package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
 balance: data: "267488100ugnot"
 realm is live: https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-feed 38 picks, chain 38 picks
-nothing new
-chain now: 38 picks
+feed 43 picks, chain 38 picks
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+Enter password.
+--= Error =--
+Data: out of gas error
+Msg Traces:
+    0  gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:gas used (10096981) exceeds tx's gas wanted (10000000) during operation: simulation
+--= /Error =--
+
+Commit 271: --= Error =-- — checking chain
+Enter password.
+--= Error =--
+Data: out of gas error
+Msg Traces:
+    0  gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:gas used (10096981) exceeds tx's gas wanted (10000000) during operation: simulation
+--= /Error =--
+
+Commit 271: --= Error =-- — checking chain
+settle 255 void @1912462
+settle 265 loss @1912463
+settle 266 win @1912464
+settle 267 loss @1912465
+settle 268 timeout @1912466
+settle 269 timeout @1912467
+commit 270 @1912468
+stopped early: commit 271 not confirmed (RPC trouble; next run continues)
+chain now: 39 picks
