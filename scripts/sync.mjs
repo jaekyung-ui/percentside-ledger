@@ -21,7 +21,7 @@ function qeval(expr) {
 function call(func, args) {
   const a = ["maketx", "call", "-pkgpath", PKG, "-func", func];
   for (const v of args) a.push("-args", String(v));
-  a.push("-gas-fee", "100000ugnot", "-gas-wanted", "10000000", "-max-deposit", "2000000ugnot",
+  a.push("-gas-fee", "200000ugnot", "-gas-wanted", "20000000", "-max-deposit", "2000000ugnot",
     "-broadcast", "-chainid", CHAIN, "-remote", RPC, "-home", GNO_HOME, "-insecure-password-stdin", KEY);
   const out = execFileSync("gnokey", a, { input: KEY_PASS + "\n", encoding: "utf8" });
   const h = out.match(/HEIGHT:\s*(\d+)/i);
