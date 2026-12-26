@@ -1,4 +1,4 @@
-run: 51868559520 sha: e969f4f3703da80dc8926c2a0af2ea4ff083775d at: 2026-12-26T00:08:23Z
+run: 51904467865 sha: e969f4f3703da80dc8926c2a0af2ea4ff083775d at: 2026-12-26T05:42:38Z
 
 warning: refs/tags/v1.8.1 8107b128e678ad794b426876850fe29e7e86b644 is not a commit!
 Note: switching to '296f29ac3a70e2110bdc84c0975aa43625b31132'.
@@ -23,37 +23,8 @@ Enter a passphrase to encrypt your private key on disk:
 Repeat the passphrase: 
 address: g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5
 package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-balance: data: "242031900ugnot"
+balance: data: "238774200ugnot"
 realm is live: https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-feed 89 picks, chain 83 picks
-Enter password.
---= Error =--
-Data: RPC error -32603 - Internal error: request timeout
-Msg Traces:
-    0  gno/tm2/pkg/crypto/keys/client/broadcast.go:174 - broadcasting bytes
-    1  gno/tm2/pkg/crypto/keys/client/maketx.go:362 - broadcast tx
---= /Error =--
-
-Settle 310: --= Error =-- — checking chain
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-Enter password.
-settle 310 win @confirmed
-settle 311 win @2124120
-settle 312 loss @2124121
-settle 313 win @2124122
-settle 314 timeout @2124123
-commit 315 @2124124
-commit 316 @2124125
-commit 317 @2124126
-commit 318 @2124127
-commit 319 @2124128
-commit 320 @2124129
+feed 89 picks, chain 89 picks
+nothing new
 chain now: 89 picks
