@@ -1,4 +1,4 @@
-run: 51904467865 sha: e969f4f3703da80dc8926c2a0af2ea4ff083775d at: 2026-12-26T05:42:38Z
+run: 51944347849 sha: e969f4f3703da80dc8926c2a0af2ea4ff083775d at: 2026-12-26T11:59:10Z
 
 warning: refs/tags/v1.8.1 8107b128e678ad794b426876850fe29e7e86b644 is not a commit!
 Note: switching to '296f29ac3a70e2110bdc84c0975aa43625b31132'.
@@ -25,6 +25,25 @@ address: g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5
 package: gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
 balance: data: "238774200ugnot"
 realm is live: https://onyx.testnets.gno.land/r/g1z7y9awq02eawye96vy43scg8xl8utvqgdnn3g5/pickledger
-feed 89 picks, chain 89 picks
-nothing new
-chain now: 89 picks
+feed: fetch failed — retry 1
+feed: fetch failed — retry 2
+feed: fetch failed — retry 3
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: Client network socket disconnected before secure TLS connection was established
+      at TLSSocket.onConnectEnd (node:internal/tls/wrap:1929:19)
+      at TLSSocket.emit (node:events:526:24)
+      at endReadableNT (node:internal/streams/readable:1965:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+    code: 'ECONNRESET',
+    path: undefined,
+    host: 'percentside.com',
+    port: 443,
+    localAddress: null
+  }
+}
+
+Node.js v24.24.0
